@@ -1,0 +1,14 @@
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\bin\Debug\net8.0\FirstLessonClass.exe
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\bin\Debug\net8.0\FirstLessonClass.deps.json
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\bin\Debug\net8.0\FirstLessonClass.runtimeconfig.json
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\bin\Debug\net8.0\FirstLessonClass.dll
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\bin\Debug\net8.0\FirstLessonClass.pdb
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.AssemblyInfoInputs.cache
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.AssemblyInfo.cs
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.csproj.CoreCompileInputs.cache
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.dll
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\refint\FirstLessonClass.dll
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.pdb
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\FirstLessonClass.genruntimeconfig.cache
+C:\Users\Lager\Desktop\Shit\FirstLessonClass\obj\Debug\net8.0\ref\FirstLessonClass.dll
